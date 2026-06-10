@@ -1,0 +1,21 @@
+:root {
+  --primary-color: #1a73e8;
+  --primary-dark: #1557b0;
+  --success-color: #0f9d58;
+  --warning-color: #f4b400;
+  --danger-color: #db4437;
+  --critical-color: #c62828;
+
+  --bg-color: #f5f7fa;
+  --card-bg: #ffffff;
+  --text-primary: #202124;
+  --text-secondary: #5f6368;
+  --text-muted: #9aa0a6;
+  --border-color: #e4e7ed;
+
+  --sidebar-width: 240px;
+  --header-height: 60px;
+  --radius: 8px;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  --transition: all 0.3s ease;
+}

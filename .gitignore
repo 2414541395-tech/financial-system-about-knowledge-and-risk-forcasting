@@ -1,0 +1,30 @@
+# 原有保留内容
+.idea/
+.venv/
+.claude/
+CLAUDE.md
+note.txt
+# IDEA/PyCharm 额外配置文件
+*.iml
+*.iws
+*.ipr
+out/
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+# 前端依赖（重点，解决你 node_modules 被提交问题）
+node_modules/
+frontend/node_modules/
+# 前端编译产物
+dist/
+build/
+# 环境变量、密钥文件
+.env
+.env.local
+# 日志、临时文件
+*.log
+*.tmp
+*.bak
+# 系统垃圾文件
+.DS_Store
